@@ -1,1 +1,2 @@
 Línea 1: Configuración inicial del proyecto
+Línea 2: Cambio realizado por la rama A
